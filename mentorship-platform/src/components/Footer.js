@@ -49,24 +49,24 @@ const Footer = () => {
             <h4 className="font-bold mb-4">Features</h4>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <a href="#" className="hover:text-white transition">
+                <button className="hover:text-white transition cursor-pointer bg-none border-none p-0 text-left">
                   Mentor Matching
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition">
+                <button className="hover:text-white transition cursor-pointer bg-none border-none p-0 text-left">
                   Session Scheduling
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition">
+                <button className="hover:text-white transition cursor-pointer bg-none border-none p-0 text-left">
                   Progress Tracking
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition">
+                <button className="hover:text-white transition cursor-pointer bg-none border-none p-0 text-left">
                   Admin Dashboard
-                </a>
+                </button>
               </li>
             </ul>
           </div>
@@ -104,15 +104,15 @@ const Footer = () => {
             © 2026 MentorHub. All rights reserved.
           </p>
           <div className="flex space-x-6 text-gray-400 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white transition">
+            <button className="hover:text-white transition cursor-pointer bg-none border-none p-0">
               Privacy Policy
-            </a>
-            <a href="#" className="hover:text-white transition">
+            </button>
+            <button className="hover:text-white transition cursor-pointer bg-none border-none p-0">
               Terms of Service
-            </a>
-            <a href="#" className="hover:text-white transition">
+            </button>
+            <button className="hover:text-white transition cursor-pointer bg-none border-none p-0">
               Cookie Policy
-            </a>
+            </button>
           </div>
         </div>
       </div>

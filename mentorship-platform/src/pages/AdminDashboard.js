@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
 import LoadingSpinner from '../components/LoadingSpinner';
 
 // Mock data
@@ -15,7 +14,6 @@ const MOCK_STATS = {
 };
 
 const AdminDashboard = () => {
-  const navigate = useNavigate();
   const [loading, setLoading] = useState(true);
   const [stats] = useState(MOCK_STATS);
   const [activeTab, setActiveTab] = useState('overview');
