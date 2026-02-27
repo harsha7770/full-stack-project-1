@@ -153,6 +153,16 @@ const Login = () => {
           >
             {loading ? 'Signing in...' : 'Sign In'}
           </button>
+
+          {/* Forgot password link */}
+          <div className="text-right mt-2">
+            <Link
+              to="/forgot-password"
+              className="text-sm text-primary hover:text-secondary font-semibold"
+            >
+              Forgot password?
+            </Link>
+          </div>
         </form>
 
         {/* Demo Credentials */}

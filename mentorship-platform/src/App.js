@@ -17,6 +17,7 @@ import AdminDashboard from './pages/AdminDashboard';
 import MentorManagement from './pages/MentorManagement';
 import SessionManagement from './pages/SessionManagement';
 import AdminProgressTracking from './pages/AdminProgressTracking';
+import ForgotPassword from './pages/ForgotPassword';
 
 import './App.css';
 
@@ -31,6 +32,7 @@ function App() {
               {/* Public Routes */}
               <Route path="/" element={<Home />} />
               <Route path="/login" element={<Login />} />
+              <Route path="/forgot-password" element={<ForgotPassword />} />
               <Route path="/register" element={<Register />} />
               <Route path="/mentors" element={<MentorList />} />
 
